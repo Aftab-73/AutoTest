@@ -1,0 +1,63 @@
+2026-04-23 13:25:59 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:25:59 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:27:43 - AutoTestPro - INFO - 
+============================================================
+2026-04-23 13:27:43 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:28:45 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:28:45 - AutoTestPro - INFO - 🚀 STARTING FULL WEBSITE TEST
+2026-04-23 13:28:45 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:28:45 - AutoTestPro - INFO - 
+📍 Running Link Check...
+2026-04-23 13:28:45 - AutoTestPro - INFO - 🔍 Starting link check for https://example.com
+2026-04-23 13:28:45 - AutoTestPro - INFO - ✅ Successfully fetched https://example.com
+2026-04-23 13:28:45 - AutoTestPro - INFO - 📊 Extracted 1 unique links from https://example.com
+2026-04-23 13:28:49 - AutoTestPro - INFO - ✅ Link check complete: 1 working, 0 broken
+2026-04-23 13:28:49 - AutoTestPro - INFO - 
+⏱️ Running Performance Test...
+2026-04-23 13:28:49 - AutoTestPro - INFO - ⏱️ Testing performance for https://example.com
+2026-04-23 13:28:49 - AutoTestPro - INFO - ✅ Load time: 0.71s (🟢 Excellent)
+2026-04-23 13:28:49 - AutoTestPro - INFO - 
+🔐 Running Security Scan...
+2026-04-23 13:28:49 - AutoTestPro - INFO - 🔐 Starting security scan for https://example.com
+2026-04-23 13:28:51 - AutoTestPro - WARNING - ⚠️ Missing security header: X-Frame-Options
+2026-04-23 13:28:51 - AutoTestPro - WARNING - ⚠️ Missing security header: Content-Security-Policy
+2026-04-23 13:28:51 - AutoTestPro - WARNING - ⚠️ Missing security header: X-XSS-Protection
+2026-04-23 13:28:51 - AutoTestPro - WARNING - ⚠️ Missing security header: X-Content-Type-Options
+2026-04-23 13:28:51 - AutoTestPro - WARNING - ⚠️ Missing security header: Strict-Transport-Security
+2026-04-23 13:28:51 - AutoTestPro - INFO - ✅ HTTPS enabled
+2026-04-23 13:28:51 - AutoTestPro - INFO - ✅ Security scan complete: 5 issues found
+2026-04-23 13:28:51 - AutoTestPro - INFO - 
+============================================================
+2026-04-23 13:28:51 - AutoTestPro - INFO - ✅ ALL TESTS COMPLETED SUCCESSFULLY
+2026-04-23 13:28:51 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:28:51 - AutoTestPro - INFO - 📄 Generating PDF report...
+2026-04-23 13:28:51 - AutoTestPro - INFO - ✅ Report saved: reports/report_example.com_20260423_132851.pdf
+2026-04-23 13:43:15 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:43:15 - AutoTestPro - INFO - 🚀 STARTING FULL WEBSITE TEST
+2026-04-23 13:43:16 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:43:16 - AutoTestPro - INFO - 
+📍 Running Link Check...
+2026-04-23 13:43:16 - AutoTestPro - INFO - 🔍 Starting link check for https://example.com
+2026-04-23 13:43:16 - AutoTestPro - INFO - ✅ Successfully fetched https://example.com
+2026-04-23 13:43:16 - AutoTestPro - INFO - 📊 Extracted 1 unique links from https://example.com
+2026-04-23 13:43:20 - AutoTestPro - INFO - ✅ Link check complete: 1 working, 0 broken
+2026-04-23 13:43:20 - AutoTestPro - INFO - 
+⏱️ Running Performance Test...
+2026-04-23 13:43:20 - AutoTestPro - INFO - ⏱️ Testing performance for https://example.com
+2026-04-23 13:43:21 - AutoTestPro - INFO - ✅ Load time: 0.67s (🟢 Excellent)
+2026-04-23 13:43:21 - AutoTestPro - INFO - 
+🔐 Running Security Scan...
+2026-04-23 13:43:21 - AutoTestPro - INFO - 🔐 Starting security scan for https://example.com
+2026-04-23 13:43:22 - AutoTestPro - WARNING - ⚠️ Missing security header: X-Frame-Options
+2026-04-23 13:43:22 - AutoTestPro - WARNING - ⚠️ Missing security header: Content-Security-Policy
+2026-04-23 13:43:22 - AutoTestPro - WARNING - ⚠️ Missing security header: X-XSS-Protection
+2026-04-23 13:43:22 - AutoTestPro - WARNING - ⚠️ Missing security header: X-Content-Type-Options
+2026-04-23 13:43:22 - AutoTestPro - WARNING - ⚠️ Missing security header: Strict-Transport-Security
+2026-04-23 13:43:22 - AutoTestPro - INFO - ✅ HTTPS enabled
+2026-04-23 13:43:22 - AutoTestPro - INFO - ✅ Security scan complete: 5 issues found
+2026-04-23 13:43:22 - AutoTestPro - INFO - 
+============================================================
+2026-04-23 13:43:22 - AutoTestPro - INFO - ✅ ALL TESTS COMPLETED SUCCESSFULLY
+2026-04-23 13:43:22 - AutoTestPro - INFO - ============================================================
+2026-04-23 13:43:22 - AutoTestPro - INFO - 📄 Generating PDF report...
+2026-04-23 13:43:22 - AutoTestPro - INFO - ✅ Report saved: reports/report_example.com_20260423_134322.pdf
